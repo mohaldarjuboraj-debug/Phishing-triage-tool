@@ -1,0 +1,8 @@
+.env
+reports/
+__pycache__/
+*.pyc
+.DS_Store
+# never commit real emails
+*.eml
+!samples/*.eml

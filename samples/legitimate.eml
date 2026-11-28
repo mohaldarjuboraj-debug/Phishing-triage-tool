@@ -1,0 +1,8 @@
+Received: from mail.company.example (mail.company.example [192.0.2.10]) by mx.company.example; Sat, 28 Nov 2026 10:00:00 +1100
+Authentication-Results: mx.company.example; spf=pass; dkim=pass; dmarc=pass
+From: Team Lead <lead@company.example>
+To: user@company.example
+Subject: Meeting notes
+Content-Type: text/plain; charset="utf-8"
+
+Notes from today are at https://intranet.company.example/notes.

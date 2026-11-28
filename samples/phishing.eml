@@ -1,0 +1,20 @@
+Received: from mail.attacker.example (mail.attacker.example [203.0.113.45]) by mx.company.example; Sat, 28 Nov 2026 09:00:00 +1100
+Authentication-Results: mx.company.example; spf=fail smtp.mailfrom=attacker.example; dkim=none; dmarc=fail header.from=bank.example
+From: "Example Bank Security" <alerts@bank.example>
+Reply-To: help@attacker.example
+To: user@company.example
+Subject: URGENT: your account will be suspended
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b1"
+
+--b1
+Content-Type: text/html; charset="utf-8"
+
+<p>Please verify your account within 24 hours:</p>
+<a href="http://198.51.100.23/login">https://www.bank.example/login</a>
+--b1
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="statement.html"
+
+harmless test content
+--b1--
